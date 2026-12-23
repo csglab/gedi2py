@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use gedi2py in your research, please cite the article below."
+type: software
+title: gedi2py
+abstract: >-
+  A scverse-compliant Python package for single-cell RNA-seq batch correction
+  and dimensionality reduction using the GEDI algorithm.
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/csglab/gedi2py"
+url: "https://csglab.github.io/gedi2py"
+keywords:
+  - single-cell
+  - RNA-seq
+  - integration
+  - batch-correction
+  - scverse
+authors:
+  - family-names: Mikaeili Namini
+    given-names: Arsham
+    orcid: "https://orcid.org/0000-0002-9453-6951"
+  - family-names: Saberi
+    given-names: Ali
+  - family-names: Najafabadi
+    given-names: Hamed S.
+    orcid: "https://orcid.org/0000-0003-2735-4231"
+preferred-citation:
+  type: article
+  title: "Atlas-level single-cell integration and clustering-free differential expression analysis with GEDI 2.0"
+  authors:
+    - family-names: Mikaeili Namini
+      given-names: Arsham
+      orcid: "https://orcid.org/0000-0002-9453-6951"
+    - family-names: Saberi
+      given-names: Ali
+    - family-names: Najafabadi
+      given-names: Hamed S.
+      orcid: "https://orcid.org/0000-0003-2735-4231"
+  journal: Bioinformatics
+  volume: 42
+  issue: 6
+  start: btag334
+  year: 2026
+  month: 6
+  doi: 10.1093/bioinformatics/btag334
+  url: "https://doi.org/10.1093/bioinformatics/btag334"
+  publisher:
+    name: Oxford University Press

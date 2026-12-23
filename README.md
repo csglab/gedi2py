@@ -126,3 +126,23 @@ gd.io.save_model(adata, "model.h5")
 ## License
 
 MIT License - see [LICENSE](LICENSE) for details.
+
+## Citing gedi2py
+
+If you use gedi2py in your research, please cite:
+
+> Mikaeili Namini A, Saberi A, Najafabadi HS. Atlas-level single-cell integration and clustering-free differential expression analysis with GEDI 2.0. *Bioinformatics*. 2026;42(6):btag334. https://doi.org/10.1093/bioinformatics/btag334
+
+```bibtex
+@article{mikaeilinamini2026gedi2,
+  title   = {Atlas-level single-cell integration and clustering-free differential expression analysis with {GEDI} 2.0},
+  author  = {Mikaeili Namini, Arsham and Saberi, Ali and Najafabadi, Hamed S.},
+  journal = {Bioinformatics},
+  volume  = {42},
+  number  = {6},
+  pages   = {btag334},
+  year    = {2026},
+  doi     = {10.1093/bioinformatics/btag334},
+  url     = {https://doi.org/10.1093/bioinformatics/btag334}
+}
+```
